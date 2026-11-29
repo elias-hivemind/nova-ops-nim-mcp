@@ -1,6 +1,8 @@
 # nova-ops-nim-mcp
 An MCP (Model Context Protocol) server that gives AI clients two tools — nim_generate_image (Flux Pro / Flux Realism) and nim_generate_video (Kling Pro image-to-video) — through NVIDIA NIM. Both tool schemas together cost ~198 tokens per turn, measured.
 
+▶ Explainer video + post copy: [EXPLAINER.md](explainer/EXPLAINER.md)
+
 ## Part of the Nova Ops shelf
 
 nova-ops-nim-mcp is one tool on the [Nova Ops](https://github.com/elias-hivemind)
