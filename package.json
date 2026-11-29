@@ -1,11 +1,15 @@
 {
-  "name": "nova-ops-nim-mcp",
-  "version": "1.0.0",
-  "description": "Nim video generation MCP server for Claude",
-  "main": "index.js",
-  "dependencies": {
-    "@anthropic-ai/sdk": "^0.24.0"
-  },
   "author": "Nova Ops",
-  "license": "MIT"
+  "description": "MCP tools for image and video generation on NVIDIA NIM (FLUX.1 image generation, Cosmos 3 image-to-video)",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "name": "nova-ops-nim-mcp",
+  "scripts": {
+    "test": "node --test"
+  },
+  "type": "commonjs",
+  "version": "1.1.0"
 }
